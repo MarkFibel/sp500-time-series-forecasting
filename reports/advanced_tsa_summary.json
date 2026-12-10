@@ -1,0 +1,33 @@
+{
+  "status": "COMPLETED",
+  "methods_introduced": [
+    "Wavelet Multiresolution Analysis (DWT db4, Donoho-Johnstone Thresholding)",
+    "Market Regime Structural Change Point Detection (ruptures PELT / RBF Kernel)",
+    "Wavelet-Enhanced LightGBM (Wavelet-LightGBM)"
+  ],
+  "wavelet_lightgbm_metrics": {
+    "MAE": 1.0346364167224358,
+    "RMSE": 1.35368979719291,
+    "MAPE (%)": 0.6086312944922715,
+    "sMAPE (%)": 0.6079615756945438,
+    "R2": 0.9228299373174409,
+    "DA (%)": 63.04347826086957
+  },
+  "market_regime_breakpoints": [
+    "2013-10-18",
+    "2014-01-24",
+    "2014-05-23",
+    "2014-12-05",
+    "2015-02-27",
+    "2015-07-24",
+    "2016-02-26",
+    "2016-12-09",
+    "2017-05-12",
+    "2017-09-01"
+  ],
+  "figures": [
+    "12_wavelet_multiresolution_denoising.png",
+    "13_market_regime_changepoints.png",
+    "14_wavelet_lightgbm_superiority.png"
+  ]
+}
