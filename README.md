@@ -60,6 +60,13 @@ RMSE ≈ `2.135` — прирост около 3%, а не 36%. Поэтому �
   и последнего дня без таргета. Выборка небольшая, поэтому выводы о значимости различий
   намеренно осторожные.
 
+### Визуализации
+
+<p align="center">
+  <img src="reports/figures/01_price_and_volume_AAPL.png" width="49%" alt="Цена и объём AAPL" />
+  <img src="reports/figures/07_ml_dl_forecasts_AAPL.png" width="49%" alt="Прогнозы ML/DL на тестовом участке" />
+</p>
+
 ## Данные
 
 Источник: [Kaggle S&P 500 dataset](https://www.kaggle.com/datasets/camnugent/sandp500),
